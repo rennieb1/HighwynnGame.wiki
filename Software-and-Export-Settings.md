@@ -1,0 +1,1 @@
+The Software and Export Settings for Highwynn:
