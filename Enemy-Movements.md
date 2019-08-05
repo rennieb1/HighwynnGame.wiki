@@ -1,0 +1,1 @@
+There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts the land, so to do the animals
