@@ -10,6 +10,6 @@ Welcome to the HighwynnGame wiki!
 * [Player & Character Mechanics](https://github.com/rennieb1/HighwynnGame/wiki/Player-&-Character-Mechanics)
 * [Enemy Movements](https://github.com/rennieb1/HighwynnGame/wiki/Enemy-Movements)
 * [Issue Template](https://github.com/rennieb1/HighwynnGame/wiki/Issue-Template)
-* ["Postmortem"](https://github.com/rennieb1/HighwynnGame/wiki/Cre311-Postmortem)
+* [CRE311 Postmortem](https://github.com/rennieb1/HighwynnGame/wiki/Cre311-Postmortem)
 
 
