@@ -1,16 +1,16 @@
-The Naming Standards for Highwynn
+The Naming Standards for Highwynn 
 
-H = Highwynn
-CA = Character Art
-SEA = Special Effects Art
-LA = Level Art
-GB = Game Build
-GL = Game Level
-CAN = Character Animation
-EA = Environment Art
-UI = UI
-An example
+* H = Highwynn
+* CA = Character Art
+* SEA = Special Effects Art
+* LA = Level Art
+* GB = Game Build
+* GL = Game Level 
+* CAN = Character Animation 
+* EA = Environment Art 
+* UI = UI
 
-H_CA_Enemy01
-
-H_GL_LevelPrototype01
+An example 
+* H_CA_Enemy01
+           
+* H_GL_LevelPrototype01
