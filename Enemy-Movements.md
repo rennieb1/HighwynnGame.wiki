@@ -12,7 +12,7 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 
 ***
 **Fox**
-![H_CA_EnemyFox_01](https://user-images.githubusercontent.com/49274927/58243430-33843180-7d83-11e9-8512-e9bf02936575.png)
+![Fox Cut Out 4](https://user-images.githubusercontent.com/49274927/62847846-1cfad000-bd0b-11e9-81f5-d9254c371605.png)
 
 * The fox attacks the player by biting 
 * A bite animation will appear when it deals damage 
@@ -21,7 +21,7 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 
 ***
 **Boar** 
-![H_CA_EnemyBoar01](https://user-images.githubusercontent.com/49274927/58243461-439c1100-7d83-11e9-83aa-4378ab495dbc.png)
+![pigpig](https://user-images.githubusercontent.com/49274927/62847687-1fa8f580-bd0a-11e9-9d4c-2371b00ca2fc.png)
 
 * The boar will deal charge at the player to deal damage
 * When it runs through the player, it flicks its head up to lift the player to deal damage
@@ -30,7 +30,7 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 
 ***
 **Capybura**
-![H_CA_EnemyCapyburra01](https://user-images.githubusercontent.com/49274927/58243481-4e56a600-7d83-11e9-8120-d05937b5197c.png)
+![NEW Capybura Cut Out 3](https://user-images.githubusercontent.com/49274927/62847844-179d8580-bd0b-11e9-9856-a172e00ca32e.png)
 
 * Bites Player to deal damage 
 * Because capybura's are social animals, they swarm the player when spotted 
