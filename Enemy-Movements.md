@@ -23,7 +23,8 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 **Boar** 
 ![pigpig](https://user-images.githubusercontent.com/49274927/62847687-1fa8f580-bd0a-11e9-9d4c-2371b00ca2fc.png)
 
-* The boar will deal charge at the player to deal damage
+* The boar will charge the player to deal damage
+* There is a knock-back where the player is immune and the boar continues to run for 1 sec and turns around to charge again 
 * When it runs through the player, it flicks its head up to lift the player to deal damage
 * Stomping walk when not in motion 
 * Squeal recording when it charges 
