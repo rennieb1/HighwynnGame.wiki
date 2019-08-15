@@ -36,6 +36,9 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 * Bites Player to deal damage 
 * Because capybura's are social animals, they swarm the player when spotted 
 * angry noise(??)
+* The Capybura can be found around burrows, one will give out a call signal and three will come out to attack, each dealing damage to player
+* They run for 1 sec before turning around to attack again 
+* To eliminate major threats from the Capybura, players can destroy the burrow with fireball and only fight the one Capybura
 
 ***
 **Flying Enemy**
