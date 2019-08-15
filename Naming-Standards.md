@@ -9,6 +9,7 @@ The Naming Standards for Highwynn
 * CAN = Character Animation 
 * EA = Environment Art 
 * UI = UI
+* CAM = Character Animation 
 
 An example 
 * H_CA_Enemy01
